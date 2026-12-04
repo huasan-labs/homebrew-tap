@@ -1,6 +1,6 @@
 cask "axis" do
-  version "0.1.0"
-  sha256 "7c704221c4947c794fd64dcb9b4510f934b04be75fbdeb1ecc8903d907765d92"
+  version "0.1.1"
+  sha256 "921b38ea7632640f3c850f19d525028adfbd4c907efac2a2f08bb694b5c0fdfd"
 
   url "https://github.com/huasan-labs/Axis/releases/download/v#{version}/Axis-#{version}.zip"
   name "Axis"
